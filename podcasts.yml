@@ -625,7 +625,7 @@
   tags: [Careers]
   venues: React Podcast
   date: 2020-10-15
-  url: https://reactpodcast.com/episodes/114/
+  url: https://chantastic.fm/episodes/114
   description: Shawn Swyx Wang opens up about his new book The Coding Career Handbook - His book shines a spotlight on career patterns and practices that many had to learn the hard way — you know, up hill in the snow both ways!
 - title: SWYX on Shoptalk Show Podcast
   slug: coding-career-shoptalk-show
@@ -795,7 +795,7 @@
   tags: [React]
   venues: React Podcast
   date: 2019-10-22
-  url: https://reactpodcast.com/69
+  url: https://chantastic.fm/episodes/69
   desc: A Pre-ReactConf Concurrent React Rundown with Swyx
   description: "
     ## Links
@@ -944,7 +944,7 @@
 
 # todo
 # link up freecodecamp-podcast
-# back up https://reactpodcast.com/69
+# back up https://chantastic.fm/episodes/69
 
 # 2017-2018 podcasts
 - title: Infinite Building
